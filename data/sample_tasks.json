@@ -1,0 +1,63 @@
+{
+  "project": {
+    "id": "proj_001",
+    "name": "Website Redesign Project",
+    "timezone": "America/New_York"
+  },
+  "tasks": [
+    {
+      "id": "task_001",
+      "title": "Complete wireframe designs",
+      "description": "Create wireframes for all main pages",
+      "status": "done",
+      "due_date": "2025-11-10T17:00:00-05:00",
+      "owner": "alice@example.com",
+      "dependencies": [],
+      "tags": ["design", "high-priority"]
+    },
+    {
+      "id": "task_002",
+      "title": "Set up development environment",
+      "description": "Configure local dev env with Docker",
+      "status": "in_progress",
+      "due_date": "2025-11-18T17:00:00-05:00",
+      "owner": "bob@example.com",
+      "dependencies": [],
+      "tags": ["engineering", "setup"]
+    },
+    {
+      "id": "task_003",
+      "title": "Review and approve color scheme",
+      "description": "Final approval needed from stakeholders",
+      "status": "blocked",
+      "due_date": "2025-11-16T12:00:00-05:00",
+      "owner": "carol@example.com",
+      "dependencies": ["task_001"],
+      "tags": ["design", "stakeholder"]
+    },
+    {
+      "id": "task_004",
+      "title": "Implement authentication system",
+      "description": "OAuth2 integration with existing system",
+      "status": "todo",
+      "due_date": "2025-11-25T17:00:00-05:00",
+      "owner": "bob@example.com",
+      "dependencies": ["task_002"],
+      "tags": ["engineering", "security"]
+    },
+    {
+      "id": "task_005",
+      "title": "Content migration plan",
+      "description": "Document plan for migrating existing content",
+      "status": "todo",
+      "due_date": "2025-11-20T17:00:00-05:00",
+      "owner": null,
+      "dependencies": [],
+      "tags": ["content", "planning"]
+    }
+  ],
+  "context": {
+    "today": "2025-11-15",
+    "calendar_events": []
+  }
+}

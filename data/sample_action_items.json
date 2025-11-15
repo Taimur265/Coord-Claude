@@ -1,0 +1,70 @@
+{
+  "action_items": [
+    {
+      "id": "ai_001",
+      "title": "Send design mockups to stakeholders",
+      "description": "Share v2 mockups for final approval",
+      "owner": "alice@example.com",
+      "due_date": "2025-11-22T17:00:00-05:00",
+      "status": "todo",
+      "priority": "high",
+      "origin": "meet_001",
+      "tags": ["design", "stakeholder"]
+    },
+    {
+      "id": "ai_002",
+      "title": "Complete dev environment setup",
+      "description": "Finish Docker configuration and test",
+      "owner": "bob@example.com",
+      "due_date": "2025-11-18T17:00:00-05:00",
+      "status": "in_progress",
+      "priority": "high",
+      "origin": "meet_001",
+      "tags": ["engineering"]
+    },
+    {
+      "id": "ai_003",
+      "title": "Get CMO approval on color scheme",
+      "description": "Follow up with CMO for final color approval",
+      "owner": "carol@example.com",
+      "due_date": "2025-11-21T12:00:00-05:00",
+      "status": "todo",
+      "priority": "high",
+      "origin": "meet_001",
+      "tags": ["design", "approval"]
+    },
+    {
+      "id": "ai_004",
+      "title": "Finalize content migration plan",
+      "description": "Document step-by-step migration approach",
+      "owner": "david@example.com",
+      "due_date": "2025-11-25T17:00:00-05:00",
+      "status": "todo",
+      "priority": "medium",
+      "origin": "meet_001",
+      "tags": ["content"]
+    },
+    {
+      "id": "ai_005",
+      "title": "Renew SSL certificates",
+      "description": "Update SSL certs before launch",
+      "owner": "bob@example.com",
+      "due_date": "2025-11-23T17:00:00-05:00",
+      "status": "todo",
+      "priority": "high",
+      "origin": "meet_001",
+      "tags": ["engineering", "security"]
+    },
+    {
+      "id": "ai_006",
+      "title": "Q3 budget report review",
+      "description": "Review and sign off on Q3 expenses",
+      "owner": "alice@example.com",
+      "due_date": "2025-11-10T17:00:00-05:00",
+      "status": "todo",
+      "priority": "medium",
+      "origin": "manual",
+      "tags": ["finance"]
+    }
+  ]
+}

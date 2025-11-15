@@ -1,0 +1,23 @@
+Weekly Project Sync - November 20, 2025
+
+Attendees: Alice, Bob, Carol, David
+
+Sprint Progress Review:
+- Wireframes completed ahead of schedule (Alice)
+- Dev environment setup 80% complete, expecting completion by Friday (Bob)
+- Content audit ongoing (David)
+
+Decision: We decided to proceed with Option B for the color scheme pending stakeholder review by EOW
+
+Blockers:
+- Color scheme approval blocked waiting for CMO feedback - Carol will follow up by Nov 21
+- SSL certificate renewal needed before launch - Bob will handle by Nov 23
+
+Action Items:
+- Alice will send design mockups to stakeholders by November 22
+- Bob will complete dev environment setup by November 18
+- Carol will get CMO approval on color scheme by November 21
+- David will finalize content migration plan by November 25
+- Bob will renew SSL certificates by November 23
+
+Next meeting: November 27, 2025 at 9:00 AM

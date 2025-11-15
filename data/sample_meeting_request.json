@@ -1,0 +1,40 @@
+{
+  "meeting": {
+    "id": "meet_001",
+    "title": "Weekly Project Sync - Website Redesign",
+    "purpose": "Review progress, identify blockers, align on priorities for next week",
+    "date": "2025-11-20",
+    "start_time": "09:00",
+    "duration_minutes": 45,
+    "participants": [
+      "alice@example.com",
+      "bob@example.com",
+      "carol@example.com",
+      "david@example.com"
+    ],
+    "owner": "alice@example.com",
+    "proposed_items": [
+      "Sprint progress review",
+      "Blocker: Color scheme approval",
+      "Development environment status",
+      "Content migration strategy",
+      "Decision: Launch date confirmation",
+      "Risk review"
+    ],
+    "materials": [
+      {
+        "name": "Sprint Board",
+        "url": "https://example.com/board"
+      },
+      {
+        "name": "Design Mockups v2",
+        "url": "https://example.com/designs"
+      }
+    ],
+    "timezone": "America/New_York"
+  },
+  "preferences": {
+    "timebox_defaults_minutes": 6,
+    "max_items": 7
+  }
+}
